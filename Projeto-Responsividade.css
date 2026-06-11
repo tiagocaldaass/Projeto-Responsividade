@@ -1,151 +1,220 @@
+/* Reset global de todos os elementos - remove estilos padrão do navegador */
 *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: "Oswald", sans-serif;
-    font-weight: 400 ;
-     color:rgba(93, 93, 125, 1);
+    margin: 0; /* Zera margens externas de todos os elementos */
+    padding: 0; /* Zera paddings internos de todos os elementos */
+    box-sizing: border-box; /* Faz com que padding/border contem no tamanho total do elemento (evita overflow) */
+    font-family: "Oswald", sans-serif; /* Define fonte padrão para todo o site */
+    font-weight: 400 ; /* Define peso da fonte como normal (não negrito) */
+     color:rgba(93, 93, 125, 1); /* Cor padrão do texto: roxo escuro sólido */
     
 }
+/* Container principal que envolve todo o conteúdo da página */
 .Wrapper{
-    width: 100vh;
-    height: 100vh;
+    width: 100vw; /* Largura total da tela do dispositivo */
+    min-height: 100vh; /* Altura mínima igual a altura total da tela (garante que ocupe a tela toda mesmo com pouco conteúdo) */
 }
 
+/* Coluna esquerda com texto e botão (desktop) */
 .content-left{
-    display: inline-block;
-    width: 60%;
-    margin-top: 20%;
-    padding-left: 136px;
+    display: inline-block; /* Permite que o elemento fique lado a lado com outros elementos inline-block */
+    width: 60%; /* Ocupa 60% da largura total da tela no desktop */
+    margin-top: 20%; /* Espaçamento superior para centralizar verticalmente */
+    padding-left: 136px; /* Espaçamento interno esquerdo para afastar o conteúdo da borda */
 }
 
+/* Coluna direita com fundo cinza e imagem (desktop) */
 .content-right{
-    display: inline-block;
-    background-color:rgba(93,93,125,0.16) ;
-    width: 40%;
-    height: 100vh;
-    position: absolute;
-    
+    display: inline-block; /* Fica lado a lado com a coluna esquerda */
+    background-color:rgba(93,93,125,0.16) ; /* Cor de fundo roxa com 16% de opacidade (tom claro) */
+    width: 40%; /* Ocupa 40% da largura total da tela (soma 100% com a coluna esquerda) */
+    height: 100vh; /* Altura total da tela no desktop */
+    position: absolute; /* Posicionamento fixo em relação ao elemento pai */
+    right: 0; /* Gruda na borda direita da tela */
+    top: 0; /* Gruda na borda superior da tela */
 }
 
+/* Estilização da imagem da pessoa na coluna direita */
 img{
-    position: relative;
-    max-height: 60%;
-    right: 100px;
-    top: 20%;
+    position: relative; /* Posicionamento relativo para ajustes de deslocamento */
+    max-height: 60%; /* Altura máxima de 60% da coluna direita */
+    right: 100px; /* Desloca a imagem 100px para a esquerda (para sobrepor a coluna esquerda) */
+    top: 20%; /* Desloca a imagem 20% para baixo para centralizar verticalmente */
+    display: block; /* Transforma em elemento de bloco para usar margens automáticas */
+    margin: 0 auto; /* Centraliza a imagem horizontalmente na coluna */
 }
+
+/* Estilização dos links do cabeçalho */
 .link-header{
-    font-size: 28px;
-    line-height: 41px;
-    word-spacing: 0px;
-    margin-right: 41px;
-    cursor: pointer;
+    font-size: 28px; /* Tamanho da fonte dos links */
+    line-height: 41px; /* Altura da linha para espaçamento vertical */
+    word-spacing: 0px; /* Zera espaçamento entre palavras */
+    margin-right: 41px; /* Espaçamento direito entre os links */
+    cursor: pointer; /* Muda o cursor para mãozinha ao passar o mouse (indica clicável) */
 }
+/* Estilo específico para o segundo link do cabeçalho */
 a:nth-child(2) {
-    opacity: 0.4;
+    opacity: 0.4; /* Deixa o segundo link com 40% de opacidade (mais apagado) */
 }
+/* Efeito ao passar o mouse em qualquer link */
 a:hover{
-    opacity: 0.4;
+    opacity: 0.4; /* Reduz opacidade ao passar o mouse, indicando interação */
 }
+/* Efeito ao clicar no link */
 a:active{
-    color: blue;
+    color: blue; /* Muda a cor para azul quando o link é clicado */
 }
 
-
+/* Estilização do título principal h1 */
 h1{
-    width: 368px;
-    font-size: 70px;
-    font-weight: 400;
-    line-height: 80px;
+    width: 368px; /* Largura fixa para o título no desktop */
+    font-size: 70px; /* Tamanho grande da fonte para destaque */
+    font-weight: 400; /* Peso de fonte normal */
+    line-height: 80px; /* Espaçamento entre linhas do título */
     
     
 }
 
+/* Estilização do parágrafo de descrição */
 p{
    
-    width: 540px;
-    opacity: 0.6;
-    margin:15px 0px;
-    font-size: 28px;
-    line-height: 48px;
-    margin-right: 131px;
+    width: 540px; /* Largura fixa do parágrafo no desktop */
+    opacity: 0.6; /* 60% de opacidade para não chamar mais atenção que o título */
+    margin:15px 0px; /* Espaçamento vertical de 15px */
+    font-size: 28px; /* Tamanho da fonte do parágrafo */
+    line-height: 48px; /* Espaçamento entre linhas */
+    margin-right: 131px; /* Espaçamento direito */
 }
 
+/* Estilização do botão principal */
 button{
-    width: 269px;
-    height: 62px;
-   border: none;
-    /*margin-top: 15px;*/
-    border-radius: 200px;
-    background: rgba(148, 153, 234, 1);
-    color: rgba(255, 255, 255, 1);
-    font-size: 24px;
-    font-weight: 400;
-    line-height: 100%;
-    word-spacing: 0px;
-    text-align: center;
-    cursor: pointer;
+    width: 269px; /* Largura fixa do botão */
+    height: 62px; /* Altura fixa do botão */
+   border: none; /* Remove borda padrão do botão */
+    /*margin-top: 15px;*/ /* Comentado: espaçamento superior que estava desativado */
+    border-radius: 200px; /* Borda extremamente arredondada, forma de pílula */
+    background: rgba(148, 153, 234, 1); /* Cor de fundo roxa clara sólida */
+    color: rgba(255, 255, 255, 1); /* Cor do texto branca */
+    font-size: 24px; /* Tamanho da fonte do botão */
+    font-weight: 400; /* Peso de fonte normal */
+    line-height: 100%; /* Altura de linha de 100% */
+    word-spacing: 0px; /* Zera espaçamento entre palavras */
+    text-align: center; /* Centraliza o texto no botão */
+    cursor: pointer; /* Cursor de mãozinha ao passar o mouse */
 }
 
-
+/* Efeito ao passar o mouse no botão */
 button:hover{
-    opacity:.8;
+    opacity:.8; /* Reduz opacidade para 80% ao passar o mouse, indica interação */
 
 }
 
+/* Efeito ao clicar no botão */
 button:active{
-    opacity: 0.5;
+    opacity: 0.5; /* Reduz opacidade para 50% quando clicado */
 }
 
+/* Estilização do cabeçalho com os links de navegação */
 header{
-   margin: 24px 0px 0px 57px;
+   margin: 24px 0px 0px 57px; /* Espaçamento superior e esquerdo */
+   position: relative; /* Posicionamento relativo */
+   z-index: 10; /* Eleva o cabeçalho acima de outros elementos, garante que fique visível */
 }
 
+/* Breakpoint para telas de tablet (largura máxima de 1200px) - ajustes para telas intermediárias */
+@media screen and (max-width:1200px){
+    .content-left{
+        padding-left: 80px; /* Reduz o espaçamento esquerdo da coluna de texto */
+        margin-top: 15%; /* Diminui o espaçamento superior para melhor encaixe */
+    }
+    h1{
+        font-size: 55px; /* Diminui tamanho da fonte do título */
+        line-height: 65px; /* Ajusta espaçamento entre linhas */
+        width: auto; /* Permite largura automática */
+        max-width: 368px; /* Mas mantém largura máxima igual ao desktop */
+    }
+    p{
+        width: auto; /* Largura automática */
+        max-width: 540px; /* Mantém largura máxima do desktop */
+        font-size: 22px; /* Diminui tamanho da fonte do parágrafo */
+        line-height: 36px; /* Ajusta espaçamento entre linhas */
+        margin-right: 50px; /* Reduz espaçamento direito */
+    }
+    img{
+        right: 50px; /* Diminui o deslocamento da imagem para a esquerda, não sobrepõe tanto */
+    }
+}
+
+/* Breakpoint para celulares grandes (largura máxima de 900px) - transforma layout de colunas para vertical */
 @media screen and (max-width:900px){
     .content-left{
-        width: 100%;
-        height: 50%;
-        padding: 0;
-        margin: 0;
+        width: 100%; /* Coluna de texto passa a ocupar 100% da largura */
+        min-height: 50vh; /* Altura mínima de metade da tela */
+        padding: 0; /* Zera paddings */
+        margin: 0; /* Zera margens */
+        display: block; /* Transforma em elemento de bloco, fica sozinho na linha */
         
 
 
     }
     .content-right{
-        display: block;/* colocará na forma vertical mobile assim a metade da tela ficará enbaixo da primeira */
-        height: auto;
-        width: 100%;
-        position: static;
-        padding: 40px;
+        display: block;/* colocará na forma vertical mobile assim a metade da tela ficará enbaixo da primeira - transforma a coluna da imagem em bloco, fica abaixo da coluna de texto */
+        height: auto; /* Altura automática, se ajusta ao tamanho da imagem */
+        width: 100%; /* Ocupa 100% da largura da tela */
+        position: static; /* Volta ao fluxo normal do documento, não fica mais posicionado absolutamente */
+        padding: 40px; /* Espaçamento interno de 40px */
     }
     img{
-        position: static;
-        max-width: 90%;/* A imagem vai oculpa até no maximo 90% da tela conforme for ajustada */
-        
+        position: static; /* Volta ao fluxo normal, remove deslocamentos */
+        max-width: 90%;/* A imagem vai oculpa até no maximo 90% da tela conforme for ajustada - Comentário original: limita a largura da imagem a 90% da tela para não encostar nas bordas */
+        right: auto; /* Remove deslocamento direito */
+        top: auto; /* Remove deslocamento superior */
     }
     
     header{
-        display: none;/* dasativa o display para fica na forma vertical mobile */
+        display: none;/* dasativa o display para fica na forma vertical mobile - esconde o cabeçalho de links no mobile para economizar espaço */
     }
     h1{
-        font-size: 45px;
-        line-height: 52px;
-        text-align: center;
-        width: auto;
-        margin: 58px 50px 0 50px;
-        line-height: 52px;
+        font-size: 45px; /* Diminui mais o tamanho do título para telas menores */
+        line-height: 52px; /* Ajusta espaçamento entre linhas */
+        text-align: center; /* Centraliza o título no mobile */
+        width: auto; /* Largura automática */
+        margin: 58px 50px 0 50px; /* Espaçamento nas laterais e superior */
+        line-height: 52px; /* Repetição do line-height, provavelmente erro no código original */
 
     }
     p{
-        margin:15px 40px;
-        width:auto;/* vai posionar a imagem automaticamente conforme o tamanho tale */
-        text-align: center;
-        font-size: 14px;
-        line-height: 24px;
+        margin:15px 40px; /* Espaçamento vertical e nas laterais */
+        width:auto;/* vai posionar a imagem automaticamente conforme o tamanho da tela -  permite que o parágrafo se ajuste ao tamanho da tela */
+        text-align: center; /* Centraliza o texto do parágrafo no mobile */
+        font-size: 18px; /* Diminui tamanho da fonte do parágrafo */
+        line-height: 28px; /* Ajusta espaçamento entre linhas */
     }
 
     button{
-        margin: 0 auto;/* para alinha o botão no meio é preciso*/
-        display: block;/* colocar a margin top e botton; 0, e o left e right; auto. */
+        margin: 0 auto;/*  margens automáticas nas laterais para centralizar o botão */
+        display: block;/* colocar a margin top e botton; 0, e o left e right; auto. - transforma em bloco para as margens automáticas funcionarem */
     }
     }
+
+/* Breakpoint para celulares pequenos (largura máxima de 480px) - ajustes finos para telas muito pequenas */
+@media screen and (max-width:480px){
+    h1{
+        font-size: 36px; /* Diminui ainda mais o tamanho do título */
+        line-height: 42px; /* Ajusta espaçamento entre linhas */
+        margin: 40px 30px 0 30px; /* Reduz os espaçamentos laterais para aproveitar melhor a tela */
+    }
+    p{
+        font-size: 16px; /* Diminui tamanho da fonte do parágrafo */
+        line-height: 24px; /* Ajusta espaçamento entre linhas */
+        margin:15px 30px; /* Reduz espaçamentos laterais */
+    }
+    button{
+        width: 90%; /* Largura de 90% da tela para telas muito pequenas */
+        max-width: 269px; /* Mantém a largura máxima do desktop para não ficar exageradamente grande */
+        height: 55px; /* Diminui a altura do botão */
+        font-size: 20px; /* Diminui tamanho da fonte do botão */
+    }
+    .content-right{
+        padding: 20px; /* Reduz o espaçamento interno da coluna da imagem */
+    }
+}

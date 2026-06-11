@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+    font-weight: 400 ;
+     color:rgba(93, 93, 125, 1);
+    
+}
+.Wrapper{
+    width: 100vh;
+    height: 100vh;
+}
+
+.content-left{
+    display: inline-block;
+    width: 60%;
+    margin-top: 20%;
+    padding-left: 136px;
+}
+
+.content-right{
+    display: inline-block;
+    background-color:rgba(93,93,125,0.16) ;
+    width: 40%;
+    height: 100vh;
+    position: absolute;
+    
+}
+
+img{
+    position: relative;
+    max-height: 60%;
+    right: 100px;
+    top: 20%;
+}
+.link-header{
+    font-size: 28px;
+    line-height: 41px;
+    word-spacing: 0px;
+    margin-right: 41px;
+    cursor: pointer;
+}
+a:nth-child(2) {
+    opacity: 0.4;
+}
+a:hover{
+    opacity: 0.4;
+}
+a:active{
+    color: blue;
+}
+
+
+h1{
+    width: 368px;
+    font-size: 70px;
+    font-weight: 400;
+    line-height: 80px;
+    
+    
+}
+
+p{
+   
+    width: 540px;
+    opacity: 0.6;
+    margin:15px 0px;
+    font-size: 28px;
+    line-height: 48px;
+    margin-right: 131px;
+}
+
+button{
+    width: 269px;
+    height: 62px;
+   border: none;
+    /*margin-top: 15px;*/
+    border-radius: 200px;
+    background: rgba(148, 153, 234, 1);
+    color: rgba(255, 255, 255, 1);
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 100%;
+    word-spacing: 0px;
+    text-align: center;
+    cursor: pointer;
+}
+
+
+button:hover{
+    opacity:.8;
+
+}
+
+button:active{
+    opacity: 0.5;
+}
+
+header{
+   margin: 24px 0px 0px 57px;
+}
+
+@media screen and (max-width:900px){
+    .content-left{
+        width: 100%;
+        height: 50%;
+        padding: 0;
+        margin: 0;
+        
+
+
+    }
+    .content-right{
+        display: block;/* colocará na forma vertical mobile assim a metade da tela ficará enbaixo da primeira */
+        height: auto;
+        width: 100%;
+        position: static;
+        padding: 40px;
+    }
+    img{
+        position: static;
+        max-width: 90%;/* A imagem vai oculpa até no maximo 90% da tela conforme for ajustada */
+        
+    }
+    
+    header{
+        display: none;/* dasativa o display para fica na forma vertical mobile */
+    }
+    h1{
+        font-size: 45px;
+        line-height: 52px;
+        text-align: center;
+        width: auto;
+        margin: 58px 50px 0 50px;
+        line-height: 52px;
+
+    }
+    p{
+        margin:15px 40px;
+        width:auto;/* vai posionar a imagem automaticamente conforme o tamanho tale */
+        text-align: center;
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    button{
+        margin: 0 auto;/* para alinha o botão no meio é preciso*/
+        display: block;/* colocar a margin top e botton; 0, e o left e right; auto. */
+    }
+    }
